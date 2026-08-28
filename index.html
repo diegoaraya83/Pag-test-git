@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MotoExtrem Adventure — Expediciones de motociclismo en montaña</title>
+  <meta
+    name="description"
+    content="Expediciones guiadas de motociclismo de aventura en alta montaña. Guías certificados, motos 4x4 y rutas homologadas por dificultad."
+  />
+
+  <!-- Tipografías: display condensada (cartel de expedición) + texto utilitario -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;600&family=Work+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- ===================== CAPA DE ESTILOS (por capas) ===================== -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="nav__logo">MotoExtrem<span>·</span>Adventure</a>
+      <a href="#contacto" class="btn btn--primary nav__cta">Reservar</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <!-- Propuesta de valor + CTA visible above the fold -->
+    <section id="inicio" class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img data-hero-imagen src="" alt="" />
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="container hero__content">
+        <p class="eyebrow" data-hero-eyebrow>Cargando…</p>
+        <h1 class="hero__title">
+          <span data-hero-titulo-pre></span> <em data-hero-titulo-acento></em>
+        </h1>
+        <p class="hero__subtitle" data-hero-subtitulo></p>
+
+        <div class="hero__actions">
+          <a href="#contacto" class="btn btn--primary" data-hero-cta-primario>Reservar mi lugar</a>
+          <a href="#plan" class="btn btn--ghost" data-hero-cta-secundario>Ver el plan</a>
+        </div>
+
+        <!-- Métricas rápidas dentro del hero: refuerzan la propuesta de valor de un vistazo -->
+        <div class="grid grid--metrics hero__meta" data-hero-meta></div>
+      </div>
+    </section>
+
+    <svg class="ridge-divider" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="currentColor" d="M0,60 L0,32 L100,50 L220,10 L340,42 L430,18 L520,46 L640,4 L760,38 L860,20 L960,48 L1080,14 L1200,36 L1200,60 Z" />
+    </svg>
+
+    <!-- ===================== BENEFICIOS ===================== -->
+    <!-- 3 beneficios clave con descripción breve -->
+    <section id="beneficios" class="section section--tight bg-alt">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-beneficios-eyebrow></p>
+          <h2 data-beneficios-titulo></h2>
+        </div>
+        <div class="grid grid--benefits" data-beneficios-grid></div>
+      </div>
+    </section>
+
+    <!-- ===================== PRUEBA SOCIAL ===================== -->
+    <!-- Testimonios reales de clientes + métricas ya mostradas en el hero -->
+    <section id="testimonios" class="section">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-social-eyebrow></p>
+          <h2 data-social-titulo></h2>
+        </div>
+        <div class="grid grid--testimonials" data-social-grid></div>
+      </div>
+    </section>
+
+    <svg class="ridge-divider ridge-divider--flip" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" style="color: var(--color-bg);">
+      <path fill="currentColor" d="M0,60 L0,32 L100,50 L220,10 L340,42 L430,18 L520,46 L640,4 L760,38 L860,20 L960,48 L1080,14 L1200,36 L1200,60 Z" />
+    </svg>
+
+    <!-- ===================== PLAN / PRECIO ===================== -->
+    <section id="plan" class="section section--tight bg-alt">
+      <div class="container grid grid--pricing">
+        <div>
+          <p class="eyebrow" data-plan-eyebrow></p>
+          <h2 data-plan-titulo style="margin-top: var(--space-xs); font-size: var(--fs-h2);"></h2>
+          <p style="margin-top: var(--space-sm); color: var(--color-text-muted); max-width: 46ch;">
+            Nuestro recorrido insignia: tres días de ruta de montaña con el respaldo logístico completo de MotoExtrem Adventure.
+          </p>
+        </div>
+
+        <div class="price-card">
+          <span class="price-card__badge" data-plan-badge></span>
+          <p class="price-card__amount" data-plan-precio></p>
+          <ul class="price-card__list" data-plan-incluye></ul>
+          <a href="#contacto" class="btn btn--primary btn--block" data-plan-cta></a>
+          <p class="form-status" data-plan-nota style="margin-top: var(--space-sm); color: var(--color-text-muted);"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA FINAL + FORMULARIO ===================== -->
+    <section id="contacto" class="section">
+      <div class="container grid grid--final">
+        <div>
+          <p class="eyebrow" data-ctafinal-eyebrow></p>
+          <h2 data-ctafinal-titulo style="margin-top: var(--space-xs); font-size: var(--fs-h2);"></h2>
+          <p style="margin-top: var(--space-sm); color: var(--color-text-muted);" data-ctafinal-texto></p>
+
+          <p style="margin-top: var(--space-md); font-family: var(--font-mono); font-size: var(--fs-small); color: var(--color-text-muted);">
+            También podés escribirnos directo a
+            <a data-whatsapp-link href="#" style="color: var(--color-moss-light);">WhatsApp: <span data-telefono-visible></span></a>
+          </p>
+        </div>
+
+        <!-- Formulario de contacto simple: nombre, teléfono y mensaje -->
+        <form id="form-contacto" novalidate>
+          <div class="form-field">
+            <label for="campo-nombre">Nombre y apellido</label>
+            <input type="text" id="campo-nombre" name="nombre" autocomplete="name" required />
+            <span class="form-field__error" data-error-for="nombre"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="campo-telefono">Teléfono</label>
+            <input type="tel" id="campo-telefono" name="telefono" autocomplete="tel" placeholder="+54 9 ..." required />
+            <span class="form-field__error" data-error-for="telefono"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="campo-mensaje">Mensaje (opcional)</label>
+            <textarea id="campo-mensaje" name="mensaje" placeholder="Contanos tu experiencia previa y la fecha que te interesa"></textarea>
+            <span class="form-field__error" data-error-for="mensaje"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block">Enviar consulta por WhatsApp</button>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span data-footer-texto></span>
+      <span>© <span data-footer-year></span></span>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp: acceso directo desde cualquier punto del scroll -->
+  <a
+    class="whatsapp-float"
+    data-whatsapp-link
+    href="#"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Escribinos por WhatsApp"
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path
+        d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5C10 9 9.5 7.8 9.3 7.3c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.6 1.1 2.8c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.7-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"
+        fill="currentColor"
+      />
+      <path
+        d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3C8.5 21.5 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3C4.2 15 3.8 13.5 3.8 12c0-4.5 3.7-8.2 8.2-8.2s8.2 3.7 8.2 8.2-3.7 8.2-8.2 8.2z"
+        fill="currentColor"
+      />
+    </svg>
+  </a>
+
+  <!-- ===================== CAPA DE LÓGICA (orden importa: datos -> servicios -> UI -> arranque) ===================== -->
+  <script src="js/config.js"></script>
+  <script src="js/validators.js"></script>
+  <script src="js/formService.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

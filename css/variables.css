@@ -1,0 +1,45 @@
+/* ===================================================================
+   VARIABLES.CSS
+   Capa de TOKENS DE DISEÑO. Todo color, fuente o espaciado que se usa
+   en el resto del sitio sale de acá. Si mañana cambian la identidad
+   de marca, este es el único archivo que hay que tocar.
+=================================================================== */
+
+:root {
+  /* --- Paleta: oscuros (asfalto / roca) + acentos del mundo moto-montaña --- */
+  --color-bg: #14110f;          /* fondo principal, "asfalto de noche" */
+  --color-bg-alt: #1c1814;      /* fondo alterno para alternar secciones */
+  --color-surface: #241f19;     /* tarjetas / superficies elevadas */
+  --color-line: #3a3128;        /* líneas divisorias sutiles */
+
+  --color-text: #f4f1ea;        /* texto principal: blanco cálido, no puro */
+  --color-text-muted: #b9b0a2;  /* texto secundario */
+
+  --color-oxide: #b5451d;       /* acento primario: óxido / metal de la moto */
+  --color-oxide-light: #d9713f;
+  --color-moss: #5c6e4a;        /* acento secundario: musgo / vegetación de montaña */
+  --color-moss-light: #7c9165;
+
+  /* --- Tipografía: display condensada (cartel de expedición) + texto utilitario --- */
+  --font-display: 'Anton', 'Arial Narrow', sans-serif;
+  --font-body: 'Work Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  /* --- Escala tipográfica fluida --- */
+  --fs-hero: clamp(2.6rem, 6vw + 1rem, 6rem);
+  --fs-h2: clamp(1.9rem, 3.2vw + 1rem, 3.2rem);
+  --fs-h3: clamp(1.2rem, 1.4vw + 1rem, 1.6rem);
+  --fs-body: clamp(1rem, 0.4vw + 0.9rem, 1.125rem);
+  --fs-small: 0.875rem;
+
+  /* --- Espaciado --- */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 7rem;
+
+  /* --- Layout --- */
+  --content-max: 1180px;
+  --radius: 2px; /* casi sin bordes redondeados: estética de placa metálica */
+}
